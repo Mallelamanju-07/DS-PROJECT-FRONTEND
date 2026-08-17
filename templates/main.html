@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGo - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">TravelGo</div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Destinations</a>
+            <a href="#">Bookings</a>
+            <a href="#">Contact</a>
+            <a href="/">Logout</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Explore The World</h1>
+            <p>Discover beautiful places and create unforgettable memories.</p>
+
+            <div class="search-box">
+                <div>
+                    <label>From</label>
+                    <input type="text" placeholder="Your city">
+                </div>
+
+                <div>
+                    <label>To</label>
+                    <input type="text" placeholder="Destination">
+                </div>
+
+                <div>
+                    <label>Date</label>
+                    <input type="date">
+                </div>
+
+                <button>Search Flights</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="destinations">
+        <h2>Popular Destinations</h2>
+        <p>Choose your next adventure</p>
+
+        <div class="cards">
+            <div class="card">
+                <div class="card-image paris">
+                    <span>Paris</span>
+                </div>
+
+                <div class="card-content">
+                    <h3>Paris, France</h3>
+                    <p>The city of lights and romance.</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image dubai">
+                    <span>Dubai</span>
+                </div>
+
+                <div class="card-content">
+                    <h3>Dubai, UAE</h3>
+                    <p>Experience luxury and adventure.</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image maldives">
+                    <span>Maldives</span>
+                </div>
+
+                <div class="card-content">
+                    <h3>Maldives</h3>
+                    <p>Relax on beautiful tropical beaches.</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 TravelGo. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
